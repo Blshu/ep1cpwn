@@ -1,0 +1,20 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserdatad
+*.xcworkspace
+DerivedData/
+build/
+ModuleCache.noindex/
+
+# Build Artifacts & IPA
+*.ipa
+*.dylib
+*.b64
+*.dSYM
+*.dSYM.zip
+verify_ipa/
+test_ipa/
+ep1cpwn_build/
+
+# Local Dependencies (Cloned externally)
+ElleKit/
